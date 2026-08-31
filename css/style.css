@@ -1,0 +1,181 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(139, 191, 250);
+    font-family: "Poppins", sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+
+
+.nav{
+    display: flex;
+    background-color: rgba(13, 96, 240, 0.763);
+    /* height: 160px; */
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    min-height: 80px;
+}
+
+    .flexb{
+        display: flex;
+        margin: 15px;
+        flex-basis: 50px;
+        height: 30px;
+        justify-content: start;
+        align-items: center;
+        flex-grow: 1;
+        max-width: 200px;
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    .linkmenu{
+        display: flex;
+        margin: 5px;
+        flex-basis: 50px;
+        height: 30px;
+        justify-content:end;
+        align-items: center;
+        flex-grow: 1;
+        max-width: 600px;
+    }
+            .item a{
+                text-decoration: none;
+                display: flex;
+                margin: 5px;
+                flex-basis: 50px;
+                height: 20px;
+                color: white;
+                justify-content: center;
+                align-items: center;
+                font-size: 15px;
+                font-weight: 600;
+            }
+
+
+
+#main{
+    display: flex;
+    background-color: rgba(5, 62, 231, 0.868);
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; 
+    min-height: 300px;
+}
+
+
+    .main1{
+        display: flex;
+        flex-direction: column;
+        margin: 10px;
+        flex-basis: 50px;
+        height: 150px;
+        justify-content: center;
+        flex-grow: 1;
+        max-width: 650px;
+    }
+        .headi{
+            display: flex;
+            margin: 0 5px;
+            font-size: 14px;
+            flex-basis: 50px;
+            align-items: center;
+        }
+        .para{
+            display: flex;
+            margin: 0 5px;
+            font-size: 15px;
+            flex-basis: 50px;
+        }
+   
+        #hero2 img{
+            display: block;
+            width: 300px;
+            height: 300px;
+        }
+
+
+
+.bottom{
+    display: flex;
+    background-color: rgba(52, 134, 242, 0.674);
+    min-height: 200px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-basis: 1000px;
+    margin: 0 auto;
+}
+    
+    #bhead1{
+        display: flex;
+        background-color: rgba(5, 62, 231, 0.868);
+        margin: 10px;
+        flex-direction: column;
+        flex-basis: 300px;
+        flex-grow: 1;
+        max-width: 300px;
+        border-radius: 20px;
+        min-height: 100px;
+    }
+        #bhead1a{
+            display: flex;
+            margin: 10px 10px 0px 10px;
+            font-size: 20px;
+        }
+        #bhead1b{
+            display: flex;
+            margin: 10px 15px 15px;
+            font-size: 15px;
+        }
+    #bhead2{
+        display: flex;
+        background-color: rgba(5, 62, 231, 0.868);
+        margin: 10px;
+        flex-direction: column;
+        flex-basis: 300px;
+        flex-grow: 1;
+        max-width: 300px;
+        border-radius: 20px;
+        min-height: 100px;
+    }
+        #bhead2a{
+            display: flex;
+            margin: 10px 10px 0px 10px;
+            font-size: 20px; 
+        }
+        #bhead2b{
+            display: flex;
+            margin: 10px 15px 15px;
+            font-size: 15px;
+        }
+    #bhead3{
+        display: flex;
+        background-color: rgba(5, 62, 231, 0.868);
+        margin: 10px;
+        flex-direction: column;
+        flex-basis: 300px;
+        flex-grow: 1;
+        max-width: 300px;
+        border-radius: 20px;
+        min-height: 100px;
+    }
+        #bhead3a{
+            display: flex;
+            margin: 10px 10px 0px 10px;
+            font-size: 20px;
+        }
+        #bhead3b{
+            display: flex;
+            margin: 10px 15px 15px;
+            font-size: 15px;
+        }
